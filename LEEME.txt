@@ -1,0 +1,32 @@
+INVITACIÓN DIGITAL — PRIMERA COMUNIÓN DE SALOMÉ
+
+La estructura sigue la experiencia del sitio de referencia:
+- Apertura animada de sobre
+- Presentación de la invitada y tarjeta original
+- Ceremonia y recepción en bloques separados
+- Padres y padrinos
+- Confirmación de asistencia
+- Cuenta regresiva y calendario
+- Cierre de la invitación
+
+ANTES DE PUBLICAR:
+1. Abre script.js y reemplaza 57XXXXXXXXXX por el número de WhatsApp que recibirá las confirmaciones (solo números, con indicativo de país).
+2. Verifica el resultado del enlace de Google Maps para Casa Campestre San Fernando. Se dejó como búsqueda por nombre porque no se proporcionó dirección exacta.
+3. Abre index.html en un navegador para probar.
+
+Mantén la carpeta assets junto a index.html, styles.css y script.js.
+Puedes desplegar esta carpeta en Vercel o Netlify.
+
+ACTUALIZACIÓN VISUAL:
+- Se añadió assets/fondo-floral-comunion.png como fondo floral rosado para toda la página.
+- Los títulos y subtítulos usan tipografía manuscrita elegante (Parisienne), con tonos rosa y dorado.
+- Las secciones mantienen fondos claros semitransparentes para que el texto siga siendo legible.
+
+
+AJUSTE RESPONSIVE DEL FONDO:
+- El fondo floral se optimizó para adaptarse al ancho de teléfonos y repetirse verticalmente.
+- Se eliminaron los fondos grandes de los contenedores para dejar visible la ilustración de fondo.
+- Se mantienen líneas y bordes suaves para separar la información.
+- El nuevo archivo de fondo es assets/fondo-floral-comunion.webp.
+
+Para actualizar GitHub, reemplaza los archivos del repositorio por el contenido de esta carpeta y conserva la estructura.

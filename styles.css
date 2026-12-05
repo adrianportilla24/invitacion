@@ -1,0 +1,133 @@
+*{box-sizing:border-box} :root{--pink:#d9578d;--deep:#b94377;--pale:#fff4f7;--gold:#b8872a;--ink:#50383f;--muted:#8f777e;--line:#efd9e1}
+html{scroll-behavior:smooth}
+body{margin:0;background-color:#fff4f7;background-image:linear-gradient(rgba(255,247,249,.24),rgba(255,247,249,.24)),url("assets/fondo-floral-comunion.png");background-position:center top;background-size:100% auto;background-repeat:repeat-y;background-attachment:fixed;color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}button,input,textarea{font:inherit}.hidden{display:none!important}
+.ambient{position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(80px);opacity:.18;pointer-events:none;z-index:-1}.ambient-a{background:#e7a5bc;top:0;left:-140px}.ambient-b{background:#edcf8c;right:-150px;bottom:0}
+.welcome{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px;position:relative;overflow:hidden;background:linear-gradient(rgba(255,247,249,.74),rgba(255,239,245,.78)),url("assets/fondo-floral-comunion.png") center/cover no-repeat}
+.welcome:before,.welcome:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #e8c3d0;border-radius:50%;opacity:.5}.welcome:before{top:-155px;left:-120px}.welcome:after{bottom:-160px;right:-120px}
+.welcome-flower{position:absolute;color:#e5aabe;opacity:.45;font-size:4rem}.flower-a{top:7%;left:7%}.flower-b{right:8%;bottom:9%}
+.eyebrow{font-family:"Parisienne",cursive;font-size:1.42rem;letter-spacing:0;text-transform:none;color:var(--gold);font-weight:400;line-height:1.15}.welcome h1,.section h2{font-family:"Parisienne",cursive;font-weight:400}.welcome h1{font-size:clamp(2rem,7vw,3.5rem);margin:12px 0 0;color:var(--gold)}.welcome h1 span,.section h2 span{color:var(--pink)}
+.welcome-name,.script-name{font-family:"Parisienne",cursive;color:var(--pink);font-size:clamp(4rem,13vw,6.4rem);line-height:1.05}
+.envelope{position:relative;width:230px;height:155px;margin:35px 0 16px;border:0;background:none;cursor:pointer;filter:drop-shadow(0 13px 18px #a35e7830);transition:transform .3s}.envelope:hover{transform:translateY(-5px)}
+.paper{position:absolute;z-index:1;left:15px;right:15px;top:8px;height:128px;background:#fffdfd;border:1px solid #edd8df;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold);font-family:"Parisienne";font-size:1.7rem;transition:transform .8s}.paper b{color:var(--pink);font-size:1.8rem}.flap{position:absolute;z-index:3;inset:0;background:#f3cbd7;clip-path:polygon(0 0,100% 0,50% 65%);transform-origin:top;transition:transform .8s}.front{position:absolute;z-index:2;inset:0;background:linear-gradient(145deg,#f7dce5,#eab7c9);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:5px}.seal{position:absolute;z-index:4;left:50%;top:60%;transform:translate(-50%,-50%);width:39px;height:39px;border-radius:50%;background:var(--gold);border:2px solid #f8e7c3;color:#fff;display:grid;place-items:center;font:1.5rem "Parisienne"}.envelope.opened .flap{transform:rotateX(180deg);z-index:0}.envelope.opened .paper{transform:translateY(-75px);z-index:4}.tap{font-size:.83rem;color:var(--muted);animation:pulse 1.8s infinite}.ornament{color:var(--gold);margin-top:12px}
+.page{max-width:760px;margin:auto;background:rgba(255,250,251,.72);backdrop-filter:blur(2px);box-shadow:0 0 60px #9c5e7412;animation:appear .8s both;position:relative;border-left:1px solid rgba(255,255,255,.65);border-right:1px solid rgba(255,255,255,.65)}.mini-header{display:flex;align-items:center;justify-content:center;gap:16px;padding:20px;color:var(--gold);font:1.55rem "Parisienne",cursive;border-bottom:1px solid var(--line);background:rgba(255,246,249,.72)}.mini-header span{color:var(--pink);font-size:1.35rem}
+.section{text-align:center;padding:58px clamp(20px,7vw,65px);background-color:rgba(255,250,251,.78)}.intro{padding-top:50px}.section h2{font-size:clamp(2.7rem,7vw,4rem);margin:12px 0;line-height:1.05}.script-name{font-size:clamp(4.2rem,13vw,6rem)}.heart-line,.thin-heart{font-size:1.8rem;color:var(--gold);margin:6px auto 15px}.intro-copy{max-width:490px;margin:0 auto 26px;line-height:1.8;color:#725e64}
+.card-art{max-width:440px;margin:0 auto}.card-art img{width:100%;height:auto;display:block;border-radius:5px;box-shadow:0 15px 35px #a66d7d26}.card-art figcaption{font:italic .82rem "Playfair Display";color:#a58b92;margin-top:12px}
+.event{background:linear-gradient(145deg,rgba(255,239,245,.91),rgba(255,250,251,.88));border-block:1px solid var(--line)}.date-panel{width:160px;margin:26px auto 32px;padding:12px;border-block:1px solid #d9b66c;color:var(--gold);display:flex;flex-direction:column;align-items:center;gap:3px}.date-panel small{font-size:.68rem;letter-spacing:.17em;font-weight:700}.date-panel strong{font:4.6rem/1.05 "Playfair Display"}
+.event-block{display:flex;gap:18px;align-items:flex-start;text-align:left;max-width:440px;margin:0 auto;padding:19px;background:rgba(255,255,255,.9);border:1px solid #f0dce3;border-radius:15px}.event-symbol{flex:0 0 48px;height:48px;border-radius:50%;background:#fbe7ed;color:var(--pink);display:grid;place-items:center;font-size:1.5rem}.event-kicker{margin:0 0 4px;color:var(--gold);font:1.35rem "Parisienne",cursive;letter-spacing:0}.event-block h3{font:1.8rem "Parisienne",cursive;margin:0 0 5px;color:var(--pink-dark,var(--deep))}.event-time{font-weight:700;margin:4px 0}.venue{margin:5px 0 9px;line-height:1.5}.text-link{color:var(--deep);font-size:.83rem;font-weight:700;text-decoration:none;border-bottom:1px solid #e7afc3;padding-bottom:2px}.thin-heart{font-size:1.3rem;margin:12px auto}
+.family{background:rgba(255,244,248,.88)}.family-panel{max-width:430px;margin:26px auto 0;padding:30px 20px;background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px #a66d7d0c}.family-flower{font-size:2rem;color:var(--pink)}.family-label{color:var(--gold);font:1.65rem "Parisienne",cursive;margin:12px 0 7px}.family-names{line-height:1.8;margin:0}.family-note{font:1.65rem "Parisienne",cursive;color:var(--pink);margin:25px auto 0}
+.rsvp{background:rgba(255,250,251,.86)}.muted{color:var(--muted);font-size:.9rem;margin-bottom:28px}#rsvpForm{max-width:460px;margin:auto;text-align:left}#rsvpForm>label{display:block;font-size:.83rem;font-weight:700;margin:18px 0 8px}#rsvpForm input[type=text],#rsvpForm textarea{width:100%;border:1px solid #ead5dc;border-radius:10px;padding:13px;background:#fffafb;color:var(--ink);outline:none}#rsvpForm input:focus,#rsvpForm textarea:focus{border-color:var(--pink);box-shadow:0 0 0 3px #e9a8c21c}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{cursor:pointer}.choice input{position:absolute;opacity:0}.choice span{display:block;text-align:center;padding:12px 8px;border:1px solid var(--line);border-radius:10px;font-size:.85rem}.choice input:checked+span{border-color:var(--pink);background:#fff0f5;color:var(--deep);font-weight:700}.hint{font-size:.73rem;color:#9b858c;margin:0 0 8px}.counter{display:flex;align-items:center;justify-content:center;gap:28px;padding:9px;border:1px solid var(--line);border-radius:10px;background:#fffafb}.counter button{width:35px;height:35px;border:0;border-radius:50%;background:#f8e3ea;color:var(--deep);font-size:1.2rem;cursor:pointer}.counter button:disabled{opacity:.4;cursor:not-allowed}.counter output{font:1.4rem "Playfair Display";min-width:20px;text-align:center}
+.gold-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:999px;padding:14px 23px;background:linear-gradient(135deg,#c99a3d,#a9751e);color:white;font-size:.86rem;font-weight:700;box-shadow:0 7px 17px #b8872730;cursor:pointer;transition:.2s}.gold-button:hover{transform:translateY(-2px)}.submit{width:100%;margin-top:24px}.center{text-align:center;margin-top:12px}.success{margin:20px auto 0;padding:22px;background:#fff4f7;border-radius:14px}.success b{font-size:2rem;color:var(--pink)}.success h3{font:1.4rem "Playfair Display";color:var(--deep);margin:8px}
+.countdown-section{background:rgba(255,239,245,.88);border-block:1px solid var(--line)}.countdown{display:flex;justify-content:center;gap:10px;margin:28px auto}.countdown div{min-width:74px;padding:14px 8px;background:#fff;border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;gap:4px}.countdown strong{font:2rem "Playfair Display";color:var(--deep);font-variant-numeric:tabular-nums}.countdown small{font-size:.65rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.calendar{margin-top:3px}
+.closing{background:rgba(255,250,251,.84)}.closing-flower{font-size:2.5rem;color:var(--pink)}.closing .script-name{margin:10px 0}.closing-line{font:1.9rem "Parisienne",cursive;color:var(--gold)}.closing-art{display:block;width:min(100%,230px);height:auto;margin:20px auto;border-radius:5px;opacity:.95}.closing>small{font-size:.63rem;letter-spacing:.1em;color:var(--muted)}footer{text-align:center;padding:20px;background:rgba(248,232,237,.9);color:#8b6c76;font:italic .95rem "Playfair Display"}footer span{color:var(--pink)}
+@keyframes pulse{50%{opacity:.5}}@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:560px){body{background-attachment:scroll}.section{padding:47px 20px}.event-block{gap:12px;padding:15px}.countdown{gap:6px}.countdown div{min-width:0;flex:1;padding:12px 3px}.countdown strong{font-size:1.55rem}.countdown small{font-size:.56rem;letter-spacing:0}.choices{grid-template-columns:1fr}.welcome-flower{font-size:2.7rem}}
+
+
+/* ===== Fondo floral visible + contenedores suaves y legibles ===== */
+body {
+  background-color: #fff3f6;
+  background-image: url("assets/fondo-floral-comunion.webp");
+  background-position: center top;
+  background-size: min(100vw, 1100px) auto;
+  background-repeat: repeat-y;
+  background-attachment: scroll;
+}
+
+/* Una capa rosa muy suave permite ver el fondo sin perder legibilidad. */
+.page {
+  background: rgba(255, 250, 252, .48);
+  backdrop-filter: blur(1.5px);
+  box-shadow: 0 0 45px rgba(156, 94, 116, .08);
+  border-left: 1px solid rgba(255,255,255,.55);
+  border-right: 1px solid rgba(255,255,255,.55);
+}
+
+.mini-header,
+.section,
+.closing {
+  background: rgba(255, 250, 252, .52);
+}
+
+.event,
+.countdown-section {
+  background: rgba(255, 239, 245, .62);
+}
+
+.family {
+  background: rgba(255, 244, 248, .58);
+}
+
+.rsvp {
+  background: rgba(255, 250, 252, .64);
+}
+
+/* Se recuperan los contenedores individuales, con transparencia moderada. */
+.event-block {
+  background: rgba(255, 255, 255, .78);
+  border: 1px solid rgba(239, 217, 225, .88);
+  box-shadow: 0 8px 22px rgba(166, 109, 125, .07);
+}
+
+.family-panel {
+  background: rgba(255, 255, 255, .76);
+  border: 1px solid rgba(239, 217, 225, .88);
+  box-shadow: 0 10px 25px rgba(166, 109, 125, .08);
+}
+
+/* La bienvenida conserva el mismo ambiente floral con una veladura ligera. */
+.welcome {
+  background:
+    linear-gradient(rgba(255, 247, 249, .48), rgba(255, 239, 245, .52)),
+    url("assets/fondo-floral-comunion.webp") center top / cover no-repeat;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: repeat-y;
+    background-attachment: scroll;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 100%;
+    background: rgba(255, 250, 252, .52);
+  }
+
+  .section {
+    padding-left: 18px;
+    padding-right: 18px;
+    background: rgba(255, 250, 252, .55);
+  }
+
+  .event-block {
+    background: rgba(255, 255, 255, .82);
+  }
+
+  .family-panel {
+    background: rgba(255, 255, 255, .80);
+  }
+
+  .welcome {
+    min-height: 100svh;
+    background-size: 100% auto;
+    background-repeat: repeat-y;
+  }
+}
+
+@media (max-width: 380px) {
+  .section h2 {
+    font-size: clamp(2.35rem, 11vw, 3.1rem);
+  }
+
+  .script-name {
+    font-size: clamp(3.8rem, 18vw, 5rem);
+  }
+
+  .event-block {
+    gap: 10px;
+    padding: 13px;
+  }
+}
